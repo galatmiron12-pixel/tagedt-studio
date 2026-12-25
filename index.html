@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tagedt Studio — Пухлик та Сірко проти Мурах</title>
+<meta name="description" content="Tagedt Studio: сайт мультфільму «Пухлик та Сірко проти Мурах»: герої, серії та гра «Злови мураху».">
+<link href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Nunito:wght@400;800&display=swap" rel="stylesheet">
+<style>
+:root{--night:#1d2a63;--ink:#17193a;--jam:#e23e62;--sun:#ffd23f;--ice:#e8f6ff;color-scheme:light}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:1.1rem/1.6 Nunito,system-ui,sans-serif;background:var(--ice);color:var(--ink)}
+h1,h2{font-family:"Rubik Mono One",Impact,sans-serif;font-weight:400;line-height:1.25;overflow-wrap:anywhere}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);display:flex;justify-content:center;gap:24px;padding:12px}
+nav a{color:#fff;font-weight:800;text-decoration:none}
+header{position:relative;overflow:hidden;background:linear-gradient(var(--night),#5b86d6);color:#fff;text-align:center;padding:48px 16px 0}
+h1{font-size:clamp(1.6rem,7vw,3.6rem);max-width:15em;margin:0 auto 12px;text-shadow:4px 4px 0 var(--jam)}
+.cats{display:flex;justify-content:center;gap:5%;margin-top:24px}
+.cats svg{width:min(42%,230px);animation:hop 2s ease-in-out infinite}
+.cats svg+svg{animation-delay:1s}
+@keyframes hop{50%{transform:translateY(-14px)}}
+.ground{background:#fff;color:var(--ink);border-radius:50% 50% 0 0/100% 100% 0 0;margin:-20px -20px 0;padding:30px 0 8px;position:relative}
+.flake{position:absolute;top:-20px;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(700px)}}
+section{max-width:820px;margin:0 auto;padding:48px 18px;scroll-margin-top:50px}
+h2{font-size:1.35rem;margin-bottom:20px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:20px;box-shadow:6px 6px 0 var(--ink)}
+.icon{font-size:3rem}
+#field{position:relative;height:300px;background:#fff;border:3px solid var(--ink);border-radius:22px;overflow:hidden}
+#ant{position:absolute;left:45%;top:40%;font-size:2.6rem;background:none;border:0;cursor:pointer;padding:8px;transition:left .2s,top .2s}
+#start{display:block;margin:16px auto;font:800 1.1rem Nunito,sans-serif;background:var(--jam);color:#fff;border:3px solid var(--ink);border-radius:40px;padding:10px 28px}
+#info{text-align:center;font-weight:800}
+footer{background:var(--ink);color:#fff;text-align:center;padding:32px 16px}
+@media(prefers-reduced-motion:reduce){.cats svg,.flake{animation:none}}
+</style>
+</head>
+<body>
+<nav><a href="#heroes">Герої</a><a href="#series">Серії</a><a href="#game">Гра</a></nav>
+<header id="top">
+<p style="font-weight:800;font-size:1.3rem">Tagedt Studio представляє</p>
+<h1>Пухлик та Сірко проти Мурах</h1>
+<p>Два коти. Одна кухня. Тисяча проблем.</p>
+<div class="cats">
+<svg viewBox="0 0 200 200" role="img" aria-label="Пухлик"><g stroke="#17193a" stroke-width="6" stroke-linejoin="round"><path d="M40 80 35 15 85 45M160 80 165 15 115 45" fill="#ff9f43"/><ellipse cx="100" cy="105" rx="80" ry="72" fill="#ff9f43"/><ellipse cx="75" cy="90" rx="18" ry="24" fill="#fff"/><ellipse cx="125" cy="90" rx="18" ry="24" fill="#fff"/><path d="M75 132q25 28 50 0" fill="#fff"/><path d="M40 165q60 30 120 0v25q-60 25-120 0z" fill="#e23e62"/></g><circle cx="80" cy="95" r="7"/><circle cx="120" cy="95" r="7"/><circle cx="100" cy="120" r="8" fill="#e23e62"/></svg>
+<svg viewBox="0 0 200 200" role="img" aria-label="Сірко"><g stroke="#17193a" stroke-width="6" stroke-linejoin="round"><path d="M40 80 30 20 85 50M160 80 170 20 115 50" fill="#9aa3b5"/><ellipse cx="100" cy="112" rx="76" ry="72" fill="#9aa3b5"/><path d="M42 68q58-80 116 0z" fill="#3d7bff"/><circle cx="100" cy="28" r="12" fill="#fff"/><ellipse cx="75" cy="100" rx="17" ry="18" fill="#fff"/><ellipse cx="125" cy="100" rx="17" ry="18" fill="#fff"/><path d="M55 76l38 14M145 76l-38 14M75 152q25-14 50 0" fill="none"/></g><circle cx="80" cy="103" r="7"/><circle cx="120" cy="103" r="7"/><circle cx="100" cy="128" r="8"/></svg>
+</div>
+<div class="ground">🐜 🐜 🐜 🍰 🐜 🐜</div>
+</header>
+<main>
+<section id="heroes"><h2>Герої</h2><div class="grid">
+<div class="card"><h3>🧣 Пухлик</h3><p>Кіт, який захищає свої смаколики. Любить поїсти й уміє готувати.</p></div>
+<div class="card"><h3>💪 Сірко</h3><p>Сірий бойовий кіт. Спочатку діє, потім думає.</p></div>
+<div class="card"><h3>🐜 Мурахи</h3><p>Маленькі, хитрі й завжди голодні. Їхній ватажок носить синю бандану.</p></div>
+</div></section>
+<section id="series"><h2>Серії</h2><div class="grid">
+<div class="card"><div class="icon">🎂</div><h3>Пілот. Торт для Пухлика</h3><p>Мурахи полюють на торт.</p></div>
+<div class="card"><div class="icon">🧺</div><h3>Серія 1. Пікнік</h3><p>Битва за кошик із їжею.</p></div>
+<div class="card"><div class="icon">🎄</div><h3>Новорічна ялинка</h3><p>Подарунки, гірлянди й непрохані гості.</p></div>
+<div class="card"><div class="icon">❄️</div><h3>Серія 3. Снігова фортеця</h3><p>Скоро! Триває виробництво.</p></div>
+</div></section>
+<section id="game"><h2>Злови мураху</h2>
+<p id="info" aria-live="polite">Спіймай якнайбільше за 20 секунд.</p>
+<button id="start">Почати гру</button>
+<div id="field"><button id="ant" aria-label="Мураха">🐜</button></div>
+</section>
+</main>
+<footer>© 2026 Tagedt Studio</footer>
+<script>
+const top_=document.getElementById('top');
+for(let i=0;i<25;i++){const f=document.createElement('span');f.className='flake';f.textContent='❄';f.setAttribute('aria-hidden','true');f.style.left=Math.random()*97+'%';f.style.animationDuration=5+Math.random()*7+'s';f.style.animationDelay=-Math.random()*10+'s';top_.appendChild(f)}
+const ant=document.getElementById('ant'),info=document.getElementById('info'),start=document.getElementById('start');
+let score=0,time=0,timer;
+function move(){ant.style.left=Math.random()*80+'%';ant.style.top=Math.random()*75+'%'}
+function show(){info.textContent='Спіймано: '+score+' · Час: '+time}
+start.onclick=()=>{clearInterval(timer);score=0;time=20;show();move();timer=setInterval(()=>{time--;move();show();if(!time){clearInterval(timer);info.textContent='Кінець! Спіймано мурах: '+score}},1000)};
+ant.onclick=()=>{if(time>0){score++;move();show()}};
+</script>
+</body>
+</html>
